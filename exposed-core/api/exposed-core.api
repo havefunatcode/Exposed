@@ -3947,9 +3947,9 @@ public final class org/jetbrains/exposed/v1/core/transactions/suspend/Transactio
 	public static final field Key Lorg/jetbrains/exposed/v1/core/transactions/suspend/TransactionContextElement$Key;
 	public fun <init> (Lorg/jetbrains/exposed/v1/core/Transaction;)V
 	public synthetic fun restoreThreadContext (Lkotlin/coroutines/CoroutineContext;Ljava/lang/Object;)V
-	public fun restoreThreadContext (Lkotlin/coroutines/CoroutineContext;Lorg/jetbrains/exposed/v1/core/Transaction;)V
+	public fun restoreThreadContext (Lkotlin/coroutines/CoroutineContext;Ljava/util/List;)V
 	public synthetic fun updateThreadContext (Lkotlin/coroutines/CoroutineContext;)Ljava/lang/Object;
-	public fun updateThreadContext (Lkotlin/coroutines/CoroutineContext;)Lorg/jetbrains/exposed/v1/core/Transaction;
+	public fun updateThreadContext (Lkotlin/coroutines/CoroutineContext;)Ljava/util/List;
 }
 
 public final class org/jetbrains/exposed/v1/core/transactions/suspend/TransactionContextElement$Key : kotlin/coroutines/CoroutineContext$Key {
